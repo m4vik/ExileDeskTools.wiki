@@ -6,32 +6,32 @@ trading desk (ExileDesk Trade), a Currency Exchange helper (Vaal Street), and re
 ## Pages
 
 **Trade and economy**
-- [ExileDesk Trade](Trade.md): Board, Stash, Trading, Economy, Settings. Live search, bulk buy, flips, regex.
-- [Vaal Street](Vaal-Street.md): the panel beside the in-game Currency Exchange.
+- [ExileDesk Trade](Trade): Board, Stash, Trading, Economy, Settings. Live search, bulk buy, flips, regex.
+- [Vaal Street](Vaal-Street): the panel beside the in-game Currency Exchange.
 
 **In game**
-- [Campaign](Campaign.md): route, zone tracking, splits and the timer.
-- [Builds](Builds.md): active build, build packs and hint packs.
-- [Info bars](Info-Bars.md): the strips around the game window (F2 / Ctrl+F2).
-- [Reward prices](Reward-Prices.md): price tags on rewards.
-- [Library](Library.md): saved in-game search regex, pasted with a hotkey.
+- [Campaign](Campaign): route, zone tracking, splits and the timer.
+- [Builds](Builds): active build, build packs and hint packs.
+- [Info bars](Info-Bars): the strips around the game window (F2 / Ctrl+F2).
+- [Reward prices](Reward-Prices): price tags on rewards.
+- [Library](Library): saved in-game search regex, pasted with a hotkey.
 
 **Trade and craft**
-- [Conveyor](Conveyor.md): batch stash pricing and the rolling helper.
-- [Craft](Craft.md): recipes, practice, shopping list, item comparison.
-- [Ritual](Ritual.md): Tribute reward picker.
-- [Instilling](Instilling.md): amulet passive picker.
-- [Farming](Farming.md): mechanics, atlas and farming order.
+- [Conveyor](Conveyor): batch stash pricing and the rolling helper.
+- [Craft](Craft): recipes, practice, shopping list, item comparison.
+- [Ritual](Ritual): Tribute reward picker.
+- [Instilling](Instilling): amulet passive picker.
+- [Farming](Farming): mechanics, atlas and farming order.
 
 **Reference**
-- [References](References.md): classes, bonuses, runes, hideouts.
-- [Notes](Notes.md): notes and checklists.
+- [References](References): classes, bonuses, runes, hideouts.
+- [Notes](Notes): notes and checklists.
 
 **Guides**
-- [Use cases](Use-Cases.md): common jobs step by step, with the pages and keys for each.
+- [Use cases](Use-Cases): common jobs step by step, with the pages and keys for each.
 
 **All keys**
-- [Hotkeys](Hotkeys.md): every default key, with the Exile Desk and Trade keys in one table.
+- [Hotkeys](Hotkeys): every default key, with the Exile Desk and Trade keys in one table.
 
 ## Ground rules
 

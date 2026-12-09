@@ -10,7 +10,7 @@ Each one names the pages and keys involved.
 3. Zones split by themselves as you go. Ctrl+Shift+F9 splits by hand if something doesn't match.
 4. Ctrl+Shift+F10 shows the timer overlay over the game.
 
-See [Campaign](Campaign.md).
+See [Campaign](Campaign).
 
 ## Follow a build
 
@@ -18,14 +18,14 @@ See [Campaign](Campaign.md).
 2. Keep the page open on a second screen, or pin the info bars (Ctrl+Shift+F7) over the game.
 3. Use the Reference pages (References, Notes) between zones without leaving the game.
 
-See [Builds](Builds.md) and [References](References.md).
+See [Builds](Builds) and [References](References).
 
 ## Find out what a reward is worth
 
 1. In an Expedition, a vendor or a Ritual, press Ctrl+Shift+E.
 2. The overlay tags each reward with its current price. Prices come from the same data as ExileDesk Trade.
 
-See [Reward prices](Reward-Prices.md) and [Ritual](Ritual.md).
+See [Reward prices](Reward-Prices) and [Ritual](Ritual).
 
 ## Search for items in the stash or trade site
 
@@ -33,7 +33,7 @@ See [Reward prices](Reward-Prices.md) and [Ritual](Ritual.md).
 2. Copy it, or press Ctrl+Shift+R and pick it from the regex menu.
 3. Paste it into the game's search box.
 
-See [Trade](Trade.md) and [Library](Library.md).
+See [Trade](Trade) and [Library](Library).
 
 ## Flip a currency on the exchange
 
@@ -42,7 +42,7 @@ See [Trade](Trade.md) and [Library](Library.md).
 3. Use Ideas or click a row, set the order, and place it yourself in the game.
 4. Each order is logged. Review the day's balance on the Vaal Street page.
 
-See [Vaal Street](Vaal-Street.md).
+See [Vaal Street](Vaal-Street).
 
 ## Check a market before you commit
 
@@ -50,7 +50,7 @@ See [Vaal Street](Vaal-Street.md).
 2. Check the item on Board for its history.
 3. Only then trade, through Vaal Street or the trade site.
 
-See [Trade](Trade.md).
+See [Trade](Trade).
 
 ## Pick a Ritual or Instilling choice
 
@@ -58,7 +58,7 @@ See [Trade](Trade.md).
 2. Instilling: look up amulet passives and Liquid Emotions before you spend the currency.
 3. Make the actual choice in game.
 
-See [Ritual](Ritual.md) and [Instilling](Instilling.md).
+See [Ritual](Ritual) and [Instilling](Instilling).
 
 ## Batch price stash items
 
@@ -66,10 +66,10 @@ See [Ritual](Ritual.md) and [Instilling](Instilling.md).
 2. Set the sell threshold on the right. Items get Sell, Run, Reroll or Dangerous verdicts, and the batch value adds up the sell pile.
 3. **Copy sell regex** gives one search for everything on the sell pile.
 
-See [Conveyor](Conveyor.md).
+See [Conveyor](Conveyor).
 
 ## Where to start
 
-- New to the tool: [Home](Home.md), then Campaign.
+- New to the tool: [Home](Home), then Campaign.
 - Trading: Trade, then Vaal Street.
-- Everything keyboard: [Hotkeys](Hotkeys.md).
+- Everything keyboard: [Hotkeys](Hotkeys).
