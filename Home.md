@@ -6,7 +6,13 @@ trading desk (ExileDesk Trade), a Currency Exchange helper (Vaal Street), and re
 ## Pages
 
 **Trade and economy**
-- [ExileDesk Trade](Trade): Board, Stash, Trading, Economy, Settings. Live search, bulk buy, flips, regex.
+- [ExileDesk Trade](Trade): Board, Stash, Trading, Economy, Settings.
+  - [Arbitrage](Trade-Arbitrage): currency loops that end with more than they started, gold fees included.
+  - [Flipping](Trade-Flipping): finding spreads, watched pairs, flipping on the exchange.
+  - [Stash and Convert](Trade-Stash): net worth, the best conversion route, Merchant.
+  - [Strat Calculator](Trade-Strat-Calculator): real profit per hour of a farm.
+  - [Economy](Trade-Economy): market history, inflation, what to hold, top movers, uniques.
+  - [Searching](Trade-Searching): saved searches, live search, bulk buy, regex, mod odds.
 - [Vaal Street](Vaal-Street): the panel beside the in-game Currency Exchange.
 
 **In game**
@@ -32,6 +38,13 @@ trading desk (ExileDesk Trade), a Currency Exchange helper (Vaal Street), and re
 
 **All keys**
 - [Hotkeys](Hotkeys): every default key, with the Exile Desk and Trade keys in one table.
+
+## About the screenshots
+
+All screenshots are from the real app. They were taken between leagues, on Standard, so some views are
+empty or show Standard's prices. Where a page needs data a fresh install doesn't have (a stash batch, a
+trade log, holdings), the example was typed in through the app or loaded with its **Demo** button; each
+such screenshot says so.
 
 ## Ground rules
 
